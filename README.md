@@ -135,6 +135,13 @@ D:\Coding_projects\gemma_4_local_setup\tools\llama.cpp\llama-cli.exe `
   -p "Why is Git useful for software teams?"
 ```
 
+### OpenAI-Compatible Local Server (OpenCode / T3 Code)
+```powershell
+# Starts (or restarts) llama-server on http://127.0.0.1:18025 with 128K unified KV context,
+# Q8_0 KV cache, Flash Attention, --reasoning off, and --jinja tool calling:
+powershell -ExecutionPolicy Bypass -File scripts\serve_gemma.ps1
+```
+
 ### Ollama (`asaf-berreby-gemma`)
 ```powershell
 # Using the local Ollama container (port 11435):
