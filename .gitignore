@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Models, checkpoints, datasets & logs
+outputs/
+checkpoints/
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+wandb/
+logs/
+.env
