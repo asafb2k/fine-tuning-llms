@@ -6,7 +6,9 @@ venv/
 *.egg-info/
 
 # Models, checkpoints, datasets & logs
-outputs/
+outputs/*
+!outputs/eval_report.md
+!outputs/training_metrics.json
 checkpoints/
 models/
 *.gguf

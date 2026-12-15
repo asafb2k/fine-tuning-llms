@@ -1,0 +1,61 @@
+{
+  "total": 1939,
+  "unique_prompts": 1939,
+  "duplicate_prompts": 0,
+  "eval_overlap": 0,
+  "english": {
+    "count": 1005,
+    "praise_coverage": 1.0,
+    "unique_opener_3gram_ratio": 0.7035,
+    "distinct_2": 0.5675,
+    "distinct_3": 0.8336,
+    "avg_chars": 859.4,
+    "min_chars": 207,
+    "max_chars": 1537
+  },
+  "hebrew": {
+    "count": 934,
+    "praise_coverage": 1.0,
+    "unique_opener_3gram_ratio": 0.7559,
+    "distinct_2": 0.6901,
+    "distinct_3": 0.8963,
+    "avg_chars": 593.2,
+    "min_chars": 201,
+    "max_chars": 829
+  },
+  "categories": {
+    "casual": 100,
+    "coding": 290,
+    "cooking": 178,
+    "creative": 68,
+    "everyday": 122,
+    "history": 142,
+    "math": 182,
+    "ml_ai": 248,
+    "productivity": 123,
+    "science": 232,
+    "travel": 165,
+    "trivia": 89
+  },
+  "styles": {
+    "en:analogy_core": 120,
+    "en:contrast_twist": 116,
+    "en:deadpan_fact": 126,
+    "en:embedded_example": 127,
+    "en:footnote_wink": 111,
+    "en:opening_hook": 117,
+    "en:witty_closing": 141,
+    "en:woven_mid": 147,
+    "he:analogy_core": 105,
+    "he:contrast_twist": 119,
+    "he:deadpan_fact": 113,
+    "he:embedded_example": 152,
+    "he:footnote_wink": 116,
+    "he:opening_hook": 92,
+    "he:witty_closing": 114,
+    "he:woven_mid": 123
+  },
+  "train_count": 1781,
+  "val_count": 158,
+  "generation_minutes": 13.97
+}
